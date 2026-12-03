@@ -48,6 +48,7 @@ trecho precisa de explicação, renomear ou extrair.
 - Horas, sizing do time → `estimativa-task`
 - Horas que o agente leva e esforço em UST da task → `estimativa-agente`
 - Teste de UI no navegador, Playwright MCP, print da tela, botão vazando → `teste-ui-playwright`
+- Áudio, ogg, transcrever, “o que ele disse”, screenshot para ler o que está escrito → `transcrever-midia`
 
 ## Domínios
 
