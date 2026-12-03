@@ -42,7 +42,7 @@ commands/   → ~/.cursor/commands/   (/revisar)
 
 ## Sob demanda
 
-`depuracao-evidencia` (bug) · `performance-app` (lentidão) · `observabilidade` (log/incidente) · `estimativa-task` (horas do time) · `estimativa-agente` (horas do agente e esforço em UST) · `teste-ui-playwright` (teste de UI no navegador: print e layout)
+`depuracao-evidencia` (bug) · `performance-app` (lentidão) · `observabilidade` (log/incidente) · `estimativa-task` (horas do time) · `estimativa-agente` (horas do agente e esforço em UST) · `teste-ui-playwright` (teste de UI no navegador: print e layout) · `transcrever-midia` (áudio e o que está escrito no screenshot)
 
 ## Domínios instalados neste repo
 
